@@ -44,29 +44,14 @@ Only `GET` operations are available for this request.
 Operation Endpoint:
 `{{baseUp}}/v1/balance`
 
+
+
 Response:
 
-`{`
-  `"object": "balance",`
-  `"available": [`
-    `{`
-      `"amount": 0,`
-      `"currency": "usd",`
-      `"source_types": {`
-        `"card": 0`
-      `}`
-    `}`
-  `],`
-  `"livemode": false,`
-  `"pending": [`
-    `{`
-      `"amount": 0,`
-      `"currency": "usd",`
-      `"source_types": {`
-        `"card": 0`
-      `}`
-    `}`
-  `]`
-`}`
+Responses will return the following codes.
+
+Code 200: Response was successfully returned
+
+
 
 
