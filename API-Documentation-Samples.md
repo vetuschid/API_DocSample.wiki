@@ -17,7 +17,9 @@ This is a sample of mockup API documents.
  - Open your Secret API Key
  - Types of Authentication
    - Bearer Token
- Ex.
+
+ Ex. of a token:
+
 curl https://api.stripe.com/v1/charges \
   -u sk_test_51QIJCtIyGSMw2zd5A6pSl3TYbAvx4OtWXTi0kZmT4HDzBQeiWymfIO3VQjtcnUYoh0PmBaTNEz1HaM62wzxY15e5006uZrO8Tk:
 
@@ -44,27 +46,27 @@ Operation Endpoint:
 
 Response:
 
-'{
-  "object": "balance",
-  "available": [
-    {
-      "amount": 0,
-      "currency": "usd",
-      "source_types": {
-        "card": 0
-      }
-    }
-  ],
-  "livemode": false,
-  "pending": [
-    {
-      "amount": 0,
-      "currency": "usd",
-      "source_types": {
-        "card": 0
-      }
-    }
-  ]
-}'
+`{`
+  `"object": "balance",`
+  `"available": [`
+    `{`
+      `"amount": 0,`
+      `"currency": "usd",`
+      `"source_types": {`
+        `"card": 0`
+      `}`
+    `}`
+  `],`
+  `"livemode": false,`
+  `"pending": [`
+    `{`
+      `"amount": 0,`
+      `"currency": "usd",`
+      `"source_types": {`
+        `"card": 0`
+      `}`
+    `}`
+  `]`
+`}`
 
 
